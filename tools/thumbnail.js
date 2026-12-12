@@ -6,9 +6,8 @@ GlobalFonts.registerFromPath(path.join(NM,'luckiest-guy/files/luckiest-guy-latin
 const L=require('../src/lib');const {BG}=require('../src/bg');const {drawCharacter}=require('../src/character');
 const c=createCanvas(1280,720),x=c.getContext('2d');x.scale(1280/1920,720/1080);
 BG.burst(x,0.5,{c1:'#FFE082',c2:'#FFB300'});
-drawCharacter(x,{style:'alex',pose:'headHold',x:1450,y:1150,scale:0.72,mood:'shocked',mouth:'D',t:1});
-L.compassLogo(x,330,800,170,1,{glow:true});
-L.txt(x,'WHAT IF AI',700,230,{size:190,rot:-0.04});
-L.txt(x,'DECIDED',700,450,{size:200,color:'#3FD0E8',rot:-0.04});
-L.txt(x,'EVERYTHING?',800,660,{size:170,color:'#FFD23F',rot:-0.04});
+drawCharacter(x,{style:'alex',pose:'headHold',x:1450,y:1150,scale:0.72,mood:'shocked',mouth:'E',t:1});
+L.compassLogo(x,1150,860,120,1,{glow:true});
+L.txt(x,'AI SAID',700,330,{size:290,rot:-0.05});
+L.txt(x,'NO.',720,640,{size:400,color:'#FF3B3B',rot:-0.05});
 fs.writeFileSync(process.argv[2],c.toBuffer('image/png'));
